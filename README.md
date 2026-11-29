@@ -4,13 +4,14 @@
 
 #### ⛔🛑⛔🛑⛔🛑⛔🛑⛔🛑⛔🛑⛔🛑⛔🛑⛔🛑⛔🛑⛔🛑⛔🛑⛔🛑⛔🛑⛔🛑⛔🛑⛔🛑⛔🛑⛔
 
-# This iCloud3 Beta/Prerelease Repo has been depreciated
+# This iCloud3 Beta/Prerelease Repo has been deprecated
 
-## Beta versions are available as Prerelease versions on the *iCloud3 Apple Device Tracker* Marketplace (HACS) Repository
+<ha-alert alert-type="error">
+<b>This repository (gcobb321/icloud3_v3) is deprecated and will not be updated again.</b><br>
+Install the v3.8.2-b1 update and restart Home Assistant. iCloud3 then moves your HACS/Marketplace installation to the iCloud3 repository (gcobb321/icloud3) by itself. Nothing is reinstalled and your iCloud3 configuration is not changed.
+</ha-alert>
 
-#### ⛔🛑⛔🛑⛔🛑⛔🛑⛔🛑⛔🛑⛔🛑⛔🛑⛔🛑⛔🛑⛔🛑⛔🛑⛔🛑⛔🛑⛔🛑⛔🛑⛔🛑⛔🛑⛔
-
-## Go to the Marketplace (HACS) screen to download the latest version of iCloud3. Search for *iCloud3 Apple Device Tracker* if it is not in the Installed or Update available list
+## Beta versions are now available as Pre-release versions in the *iCloud3 Apple Device Tracker* repository (gcobb321/icloud3)
 
 #### ⛔🛑⛔🛑⛔🛑⛔🛑⛔🛑⛔🛑⛔🛑⛔🛑⛔🛑⛔🛑⛔🛑⛔🛑⛔🛑⛔🛑⛔🛑⛔🛑⛔🛑⛔🛑⛔
 
@@ -39,15 +40,21 @@
 
 
 
-## This Beta/Development Repo is being retired. Beta versions are available as prerelease versions in the main iCloud3 repo
+## This Beta/Development Repo has been retired. Beta versions are available as pre-release versions in the main iCloud3 repo
 
-#### Maketplace HA v2026.11 Support
+#### What happens after you install the v3.8.2-b1 update
 
-Future iCloud3 beta versions will only be published as ***\*pre-releases in the main iCloud3 repository\**** (`gcobb321/icloud3`). This beta/development repository (`gcobb321/icloud3_v3`) is being retired. This beta release is the last one that will be released there.
+1. Install the update and restart Home Assistant.
+2. A few minutes after Home Assistant finishes starting, iCloud3 switches your installation from the *iCloud3 Beta* repository to *iCloud3 Apple Device Tracker* (`gcobb321/icloud3`).
+3. A notice is shown in **Settings > Repairs**: *iCloud3 > Switched to the iCloud3 Repository*. Read it and select **Submit** to dismiss it.
 
-This prepares for Home Assistant 2026.11, where the built-in ***\*Marketplace\**** integration replaces HACS.  HACS supported multiple repos that with the same HA Domain (`iCloud3`), that is the main and beta repo  (`gcobb321/icloud3 and icloud3_v3`) could both provide the code for iCloud3. With Marketplace, that changed. The `iCloud3` domain can only be tied to one GitHub Repo (`gcobb321/icloud3`).
+When it is done, *iCloud3 Beta* is no longer listed in HACS/Marketplace and future updates come from the iCloud3 repository. Beta versions are offered as **pre-release** versions of iCloud3. To stop getting them, go to **iCloud3 Configure > Tools > iCloud3 Beta Version**, or turn off the iCloud3 *Pre-release* switch on the HACS/Marketplace iCloud3 device.
 
-After installing and restarting HA, a Repair issue ***\*iCloud3: Beta Versions are moving to the iCloud3 Repo\****. Open that Repair Issue, read the notes and click ***\*Submit\****. A complete description of this is found at the end of these Release Notes.
+If iCloud3 could not make the change itself, a Repairs issue is shown instead: **iCloud3: Beta Versions are moving to the iCloud3 Repo**. Open it and select **Submit**. If you installed iCloud3 manually (not with HACS or Marketplace), download future versions from the [iCloud3 releases](https://github.com/gcobb321/icloud3/releases).
+
+#### Why
+
+Home Assistant 2026.11 replaced HACS with the built-in **Marketplace** integration. HACS let two repositories (`gcobb321/icloud3` and `gcobb321/icloud3_v3`) install the same `icloud3` integration. Marketplace allows only one, so beta versions are now published as pre-releases in the iCloud3 repository (`gcobb321/icloud3`).
 
 -----
 
@@ -148,9 +155,7 @@ Although Home Assistant has it's own official iCloud component, iCloud3 goes far
 
 - **iCloud3 User Guide** -The User Guide is quite extensive and can be found [here](https://gcobb321.github.io/icloud3_docs/#/)
 
-- **iCloud3 GitHub Repository** - The primary GitHub Repository is [here](https://github.com/gcobb321/icloud3)
-
-- **iCloud3 Development GitHub Repository** - The Development Repository is used for beta version changes that have not been released yet is [here](https://github.com/gcobb321/icloud3_v3)
+- **iCloud3 GitHub Repository** - The GitHub Repository, with the released and pre-release (beta) versions, is [here](https://github.com/gcobb321/icloud3)
 
   
 
